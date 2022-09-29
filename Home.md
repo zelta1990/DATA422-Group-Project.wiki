@@ -17,11 +17,15 @@ Column description  https://opendata-nzta.opendata.arcgis.com/pages/cas-data-fie
 target audience: city council
 redundant columns: TBD
 topic: frequency vs location/streetlight/traffic control/speed/stray animal/number of lanes(?)/road lane/slip or flood
+
 Kyle: frequency count of location;identify redundant columns; coordinates conversion
+
 Kenneth: road lane/number of lanes
+
 Miguel: speed/traffic control
 
 Xiaoshi: street light/stray animal/slip or flood
+
 R graph gallery for interactive map: https://r-graph-gallery.com/interactive-charts.html
 
 NZMG to lat lon converter: https://www.geodesy.linz.govt.nz/concord/
