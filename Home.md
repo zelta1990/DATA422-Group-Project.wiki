@@ -95,35 +95,37 @@ fields that I identified yesterday (Thu. evening)
 
 **About 100 words**, identifying the foregoing, ought to be incorporated into the conclusion
 
-For some decades, indeed from the inception of computer usage by 'industry' in the largest sense of the word
+For some decades, indeed from the inception of computer usage by 'industry' in the largest sense of the word,
 there has been a tacit distinction between behaviour in regard to computers and that of filing cabinets or office
 draws. In general the law prevents intrusions of filing cabinets etc via trespass but specific legalisation has been
-enacted in all countries with with regard to 'computer hacking'
+enacted in all countries with with regard to 'computer hacking'.
 
 Garczarek and Steuer (2019, p. 2) observe that "There is currently no generally agreed definition of data science" 
 [concurring with the RSS p. 2] but the authors do cite an reference noting that (1) data science should become a profession
 in the sense of a "grounding" in science, and a responsibility to society in the context that (2) exploratory statistics 
 is a historical predecessor of data science.
 
-There is also the philosophical distinction between ethics and molarity. Ultimately ethics is concerned with the conduct
-in question itself, in terms of free will of individuals and morality is concerned with the principles of write and wrong
+There is also the philosophical distinction between ethics and morality. Ultimately ethics is concerned with the conduct
+in question itself, in terms of free will of individuals and morality is concerned with the principles of right and wrong
 often defined, if not enforced, in a cultural setting. The former Trade Practices Act, largely superseded by the Fair 
-Trading Act (1986 NZ) is an example where ethical duties are imposed upon producers. 
+Trading Act (1986 NZ), is an example where ethical duties are imposed upon producers. 
 
-The principal ethical dilemma is concerned with the balance between individual privacy and right to access of reliable
+The principal ethical dilemma is concerned with the balance between individual privacy and the right of access to reliable
 information about the country and the location in which one resides. The principles that the Royal Statistical Society
 (RSS) advocates are as follows
 
-Seek to enhance the value of data science for society : recognise a professional responsibility
-Avoid harm : (of any form; financial or reputation) to others and self
-Apply and maintain professional competence : relates to 1 but emphasises 'best practice'
-Seek to preserve or increase trustworthiness : relates to 1. and 2. 
-Maintain accountability and oversight : relates to operationg constraints with respect to (e.g.) algorithmic profiling
+1. Seek to enhance the value of data science for society : recognise a professional responsibility
+2. Avoid harm : (of any form; financial or reputation) to others and self
+3. Apply and maintain professional competence : relates to 1 but emphasises 'best practice'
+4. Seek to preserve or increase trustworthiness : relates to 1. and 2. 
+5. Maintain accountability and oversight : relates to operating constraints with respect to (e.g.) algorithmic profiling
 
 Garczarek and Steuer (p. 14) conclude with the observations that:
  
 1. there is an obligation on the part of data scientists to consider the consequences of one’s actions and that
 2. the responsibility for the consequences grows with the increasing reliance on information and data.
+
+It is with these principles in mind that the study has been undertaken. 
 
 **Conclusion**
 To this end the project has ...(describe the ethical attributes of the project)
