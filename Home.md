@@ -122,8 +122,8 @@ Maintain accountability and oversight : relates to operationg constraints with r
 
 Garczarek and Steuer (p. 14) conclude with the observations that:
  
-. there is an obligation on the part of data scientists to consider the consequences of one’s actions and that
-. the responsibility for the consequences grows with the increasing reliance on information and data.
+1. there is an obligation on the part of data scientists to consider the consequences of one’s actions and that
+2. the responsibility for the consequences grows with the increasing reliance on information and data.
 
 **Conclusion**
 To this end the project has ...(describe the ethical attributes of the project)
