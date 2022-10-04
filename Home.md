@@ -30,6 +30,8 @@ R graph gallery for interactive map: https://r-graph-gallery.com/interactive-cha
 
 NZMG to lat lon converter: https://www.geodesy.linz.govt.nz/concord/
 
+## Collating All Accidents
+
 Hi,
 
 The 'top' 25 locations for traffic collisions follow. At about line 290 the incidence has 
@@ -62,7 +64,7 @@ fields that I identified yesterday (Thu. evening)
 *     4	SH 74, 463 
 *     5	MOORHOUSE AVENUE, 461 
 *     6	BLENHEIM ROAD, 413 
-*    7	FERRY ROAD, 358 
+*     7	FERRY ROAD, 358 
 *     8	SH 73, 348 
 *     9	MAIN SOUTH ROAD, 325 
 *    10	SH 75, 307 
