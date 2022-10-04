@@ -83,3 +83,58 @@ fields that I identified yesterday (Thu. evening)
 *    23	WAIRAKEI ROAD, 161 
 *    24	PAGES ROAD, 158 
 *    25	HILLS ROAD, 148 
+## ---------------------
+## Proposed 'nod' to ethical undertakings.
+### To be included as part of the introduction to the project which also ought to include a
+* purpose
+* intended audience
+* methodology
+* results
+* conclusion
+* possibly : an executive summary
+
+**About 100 words**, identifying the foregoing, ought to be incorporated into the conclusion
+
+For some decades, indeed from the inception of computer usage by 'industry' in the largest sense of the word
+there has been a tacit distinction between behaviour in regard to computers and that of filing cabinets or office
+draws. In general the law prevents intrusions of filing cabinets etc via trespass but specific legalisation has been
+enacted in all countries with with regard to 'computer hacking'
+
+Garczarek and Steuer (2019, p. 2) observe that "There is currently no generally agreed definition of data science" 
+[concurring with the RSS p. 2] but the authors do cite an reference noting that (1) data science should become a profession
+in the sense of a "grounding" in science, and a responsibility to society in the context that (2) exploratory statistics 
+is a historical predecessor of data science.
+
+There is also the philosophical distinction between ethics and molarity. Ultimately ethics is concerned with the conduct
+in question itself, in terms of free will of individuals and morality is concerned with the principles of write and wrong
+often defined, if not enforced, in a cultural setting. The former Trade Practices Act, largely superseded by the Fair 
+Trading Act (1986 NZ) is an example where ethical duties are imposed upon producers. 
+
+The principal ethical dilemma is concerned with the balance between individual privacy and right to access of reliable
+information about the country and the location in which one resides. The principles that the Royal Statistical Society
+(RSS) advocates are as follows
+
+Seek to enhance the value of data science for society : recognise a professional responsibility
+Avoid harm : (of any form; financial or reputation) to others and self
+Apply and maintain professional competence : relates to 1 but emphasises 'best practice'
+Seek to preserve or increase trustworthiness : relates to 1. and 2. 
+Maintain accountability and oversight : relates to operationg constraints with respect to (e.g.) algorithmic profiling
+
+Garczarek and Steuer (p. 14) conclude with the observations that:
+ 
+. there is an obligation on the part of data scientists to consider the consequences of one’s actions and that
+. the responsibility for the consequences grows with the increasing reliance on information and data.
+
+**Conclusion**
+To this end the project has ...(describe the ethical attributes of the project)
+
+**References**
+
+Garczarek, U. Steuer, D.	2019	Approaching Ethical Guidelines for Data Scientists	Research gate
+									https://www.researchgate.net/publication/330410013
+
+Floridi1, L. Taddeo1, M. 	2016	What is data ethics?	Oxford Institute, University of Oxford,
+									http://dx.doi.org/10.1098/rsta.2016.0360
+
+				2019	A Guide for Ethical Data Science	Royal Statistical Society (RSS)
+
