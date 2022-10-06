@@ -140,3 +140,6 @@ Floridi1, L. Taddeo1, M. 	2016	What is data ethics?	Oxford Institute, University
 
 				2019	A Guide for Ethical Data Science	Royal Statistical Society (RSS)
 
+-------------------------------------
+Links for API
+https://www.nzta.govt.nz/traffic-and-travel-information/use-our-data/about-the-apis/christchurchy-traffic-api/
