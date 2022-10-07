@@ -186,5 +186,37 @@ v. sort descends '-r'; the delimiter is a ',' n = numeric on the 2nd field k = '
 vi. pipe to awk (comma as field delimiter) and reverse the columns (qty first then location)
 
 vii.  freqBangs.txt is a file to receive the output (that can be renamed)
+-----------------------------------------------------------------------------------
+## The next stage (at least for me)
+
+As per the discussion undertaken at our recent meeting,  as I understand the matter, we require a: 
+1. frequency of locations for serious and fatal injury and 
+2. total for such events
+
+As for recording fields or columns, I suggest as a temporary measure (final decisions may be made later), that
+we include:
+
+* GPS Lat/Long, location1, 
+* crashSeverity (will be either serious or fatal), 
+* light, 
+* speedLimit, and 
+* weatherA
+* WGS84 (X & Y) can be included too. 
+
+Selecting these fields requires one line so it isn't a big deal as a temporary measure. It is not the final product.
+It seems to be that years 2012 .. 2021 should be placed into a 'for loop' and processed as follows:
+
+for (y in years)\
+  {\
+  obtain frequency count of locations for the year\
+  write to a file (.csv or .xlsx) for further analysis\
+  obtain total frequency count for the year\
+  }
+
+plot the freq_count array against year (simple bar)\
+then function coffee()
+
+What does everyone think? In particular, if there is a more efficient method do let me know. I'll experiment
+with group by and summary as Xiaoshi has suggested.
 
 
