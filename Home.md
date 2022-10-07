@@ -143,3 +143,48 @@ Floridi1, L. Taddeo1, M. 	2016	What is data ethics?	Oxford Institute, University
 -------------------------------------
 Links for API
 https://www.nzta.govt.nz/traffic-and-travel-information/use-our-data/about-the-apis/christchurchy-traffic-api/
+===================
+##	The story so far
+
+The file **Filter2012.R** does the lifting; at least for the moment. The file contains the code
+to 
+1.	transform wg to gps
+2. 	create a frequency count of location of streets.
+3.	select serious and fatal accidents and
+4.	remove non-useful information from location 1 (the main location)
+
+The original idea was to create a table and monkey with the table (see the end of the file). However,
+dplyr count was used instead because although I could convert 'toy' tables to arrays of df I could
+not convert the table of street names to a df (and neither could the tutors).
+
+For comparison I have uploaded **freqBangs.txt** as a comparison to what **Filter2012.R** creates.
+There are a few differences but the serious accident count has declined to ones and twos. Overall,
+both files are probably representative over the two decades. 
+
+Only what is necessary to produce a freq count of data is active in **Filter2012.R**; the remainder
+has been tested but is commented out.
+
+*The next step (I believe) is to plot or record rankings by year. However are all serious instances to be
+reported or the major instances to about 3 and then group the ones and twos*. There are pros & cons.
+
+**The script using Linux** (same on a MAC with the unix stuff installed)
+
+Rscript LocFreq.R | tr -s ' ' | sed -e 's/^ //' | awk FNR-1 |./a.out |sort -r -t, -n -k2 | awk -F, '{print $2, $1}' > freqBangs.txt
+
+The command takes the output from the script file **and** 
+
+i reduces multiple spaces [chr(32)] to a single space
+
+ii. deletes the leading space 
+
+iii.  deletes the first (actually blank) line
+
+iv. a 'c' program combines the street and the count, that appears on a subsequent line, into a single line
+
+v. sort descends '-r'; the delimiter is a ',' n = numeric on the 2nd field k = '2'
+
+vi. pipe to awk (comma as field delimiter) and reverse the columns (qty first then location)
+
+vii.  freqBangs.txt is a file to receive the output (that can be renamed)
+
+
