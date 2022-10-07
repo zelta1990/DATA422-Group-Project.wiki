@@ -186,7 +186,9 @@ v. sort descends '-r'; the delimiter is a ',' n = numeric on the 2nd field k = '
 vi. pipe to awk (comma as field delimiter) and reverse the columns (qty first then location)
 
 vii.  freqBangs.txt is a file to receive the output (that can be renamed)
+
 -----------------------------------------------------------------------------------
+
 ## The next stage (at least for me)
 
 As per the discussion undertaken at our recent meeting,  as I understand the matter, we require a: 
