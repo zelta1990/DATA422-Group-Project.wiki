@@ -221,4 +221,86 @@ then function coffee()
 What does everyone think? In particular, if there is a more efficient method do let me know. I'll experiment
 with group by and summary as Xiaoshi has suggested.
 
+----------------------------------------------------------------------------------------------------------------
+
+<div align="center"> 
+<h2 align="center">  Project: Determining the frequency of location of serious and fatal accidents in the vicinity of Christchurch City.
+</h2> </div>
+
+Contributors: (surnames and email id to be added)\
+	Xiaoshi\
+	Miguel Montalla\
+	Kennith\
+	Kyle Hargraves		(kha166)\
+	[square brackets imply footnotes or other references]
+
+<h3 align="center">  Introduction to the Project </h3> </div>
+
+**Purpose**
+
+The purpose of the project is to create a mock report to the Christchurch City Council which identifies 
+the location of serious accidents [defined by ..] and fatal accidents within or about Christchurch city. The report
+may motivate some additional research by the Council with the objective of developing initiatives to reduce the
+incidence of collisions at the locations identified. 
+
+**Intended audience**
+
+The project ought to be of interest to anyone who is in an  administrative local government position within Canterbury or anyone associated with the transport industry or indeed any member of the public concerned with reducing the incidence of fatal or serious traffic collisions.
+
+**Methodology**
+
+The question that confronts any data scientist is how best to present the data to obtain 
+
+i the maximum information from the dataset and 
+
+ii to present the data (tables, graphs, descriptions) in a comprehensive and comprehendible  manner.
+
+The question does not lend itself to an uniform answer but is contingent upon the nature or completeness
+or integrity of the data and, to a large extent, the intended audience. The technical specifics are often
+omitted for a general audience. 
+
+This project is obliged to address the forgoing question also. One approach may well be to consider
+the location with the least number of missing values and from that location collate the instances
+by street name as a group and count the instances. A second approach, which is the adopted approach for
+the project, is to consider the two locations provided [referred to in the data file] as 'location1' and
+'location2' and undertake a frequency of collisions upon that basis. The former approach is likely to provide
+a greater number of incidents of collission but it is deemed by the group that the serious collusions identified
+will be represenative of serious collussions in general. 
+
+The information obtained from this approach is presented in summary as a table and also graphically as a heat 
+map {or interactive map}
+
+The data source for the project is a .csv spreadsheet, namely, 'Crash_data_chch.csv' which contains almost 
+52,000 rows and 72 columns recording official traffic accidents over the last 21 years. The data for 2022,
+at the writing of the report, is incomplete.  
+
+Although the data source spans two decades collisions over the last decade were deemed more relevant upon
+the assumption that corrections with regard to policy may have been implemented over the period 2000-2011
+and that data that spans a decade is the more useful, contemporary, data.
+
+**Ethical Considerations**
+
+For some decades, indeed from the inception of computer usage by 'industry' in the largest sense of the word,
+there has been a tacit distinction between behaviour in regard to computers and that of filing cabinets or office
+draws. In general the law prevents intrusions of filing cabinets etc via trespass but specific legalisation has
+been enacted in all countries with with regard to 'computer hacking'. It would appear, from a legal point of view,
+that the latter activity is deemed more detremental than the former.
+
+Nevertheless, Garczarek and Steuer (2019, p. 2) observe that "There is currently no generally agreed definition
+of data science" 
+[concurring with the Royal Statistical Society (RSS) p. 2] but the authors do cite an reference noting that 
+1. data science
+should become a profession in the sense of a "grounding" in science, and a responsibility to society in the context that
+2. exploratory statistics is a historical predecessor of data science.
+
+The principal ethical dilemma for data science is concerned with the balance between individual privacy and the right of
+access to reliable information about the country and the location in which one resides. The Royal Statistical Society advocates five principles but the two main principles are to: 
+
+i seek to enhance the value of data science for society : i.e. recognise a professional responsibility and
+
+ii avoid harm : (of any form; financial or reputation) to others and, by implication, self
+
+**results**
+
+**conclusion**
 
