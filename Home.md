@@ -30,6 +30,23 @@ R graph gallery for interactive map: https://r-graph-gallery.com/interactive-cha
 
 NZMG to lat lon converter: https://www.geodesy.linz.govt.nz/concord/
 
+## 2022-10-13 Column selection
+advisorySpeed
+bicycle
+cliffBank
+flatHill
+guardRail
+light
+motorcycle
+NumberOfLanes
+roadLane
+speedLimit
+streetLight
+trafficControl
+trafficIsland
+weatherA
+weatherB
+
 ## Collating All Accidents
 
 Hi,
