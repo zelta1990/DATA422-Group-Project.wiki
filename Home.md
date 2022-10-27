@@ -1,6 +1,6 @@
 # Welcome to the DATA422-Group-Project wiki!
 
-#Christchurch Crash Data Interactive Map User Manual  
+# Christchurch Crash Data Interactive Map User Manual  
 
  
 
